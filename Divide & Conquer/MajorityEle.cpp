@@ -28,8 +28,8 @@ int majorityEle(vector<int> &nums){
     
 }
 
-int main() {
-
-    vector<int> nums = {2,2,1,1,1,2,2};
-    cout<<majorityEle(nums);
-}
+// int main() {
+// 
+//     vector<int> nums = {2,2,1,1,1,2,2};
+//     cout<<majorityEle(nums);
+// }

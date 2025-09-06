@@ -14,7 +14,7 @@ void printAllOccurrences( vector<int> arr , int key , int i ){
 
 }
 
-int main(){
-    vector<int> arr={3, 2, 4, 5, 6, 2, 7, 2, 2};
-    printAllOccurrences( arr, 2 , 0);
-}
+// int main(){
+//     vector<int> arr={3, 2, 4, 5, 6, 2, 7, 2, 2};
+//     printAllOccurrences( arr, 2 , 0);
+// }

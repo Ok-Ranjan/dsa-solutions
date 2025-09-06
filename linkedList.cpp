@@ -413,29 +413,29 @@ Node* oddEvenLL(Node* head){
     return evSt;
 }
 
-int main() {
-    List l1;
-    l1.push_front(3);
-    l1.push_front(2);
-    l1.push_front(1);
-
-    l1.push_back(40);
-    l1.push_back(43);
-    l1.push_back(48);
-
-    l1.insert(100,2);
-    l1.insert(200,10);
-    l1.insert(10,0);
-
-    l1.printList();
-    
-    // l1.head = mergeSort(l1.head);
-    // l1.head = zigZag(l1.head);
-
-    // l1.head = swapping(l1.head,40,2);
-    Node* head = oddEvenLL(l1.head);
-
-    printList(head);
-
-    return 0;
-}
+// // int main() {
+// //     List l1;
+// //     l1.push_front(3);
+// //     l1.push_front(2);
+// //     l1.push_front(1);
+// // 
+// //     l1.push_back(40);
+// //     l1.push_back(43);
+// //     l1.push_back(48);
+// // 
+// //     l1.insert(100,2);
+// //     l1.insert(200,10);
+// //     l1.insert(10,0);
+// // 
+// //     l1.printList();
+// //     
+// //     // l1.head = mergeSort(l1.head);
+// //     // l1.head = zigZag(l1.head);
+// // 
+// //     // l1.head = swapping(l1.head,40,2);
+// //     Node* head = oddEvenLL(l1.head);
+// // 
+// //     printList(head);
+// // 
+// //     return 0;
+// // }

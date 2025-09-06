@@ -30,10 +30,10 @@ int trap(int *heights,int n){
 }
 
 
-int main(){
-    int heights[7]={4,2,0,6,3,2,5};
-    int n=sizeof(heights)/sizeof(int);
-    cout<<trap(heights,n);
-
-    return 0;
-}
+// // int main(){
+// //     int heights[7]={4,2,0,6,3,2,5};
+// //     int n=sizeof(heights)/sizeof(int);
+// //     cout<<trap(heights,n);
+// 
+// //     return 0;
+// // }

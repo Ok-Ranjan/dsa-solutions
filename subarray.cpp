@@ -11,7 +11,7 @@ void subArray(int arr[],int n){
         cout<<endl;
     }
 }
-int main(){
-    int arr[]={1,2,3,4,5};
-    subArray(arr,5);
-}
+// // int main(){
+// //     int arr[]={1,2,3,4,5};
+// //     subArray(arr,5);
+// // }

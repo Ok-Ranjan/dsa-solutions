@@ -42,9 +42,9 @@ int sumOfSubarray3(int *arr,int n){
 }
 
 
-int main(){
-    int arr[]={2,-3,6,-5,4,2};
-    cout<<sumOfSubarray2(arr,6);
-
-    return 0;
-}
+// // int main(){
+// //     int arr[]={2,-3,6,-5,4,2};
+// //     cout<<sumOfSubarray2(arr,6);
+// 
+// //     return 0;
+// // }

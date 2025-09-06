@@ -29,8 +29,8 @@ int trap(vector<int>& heights){
     return waterTrapped;
 }
 
-int main(){
-    vector<int> heights={4,2,0,6,3,2,5};
-
-    cout<<trap(heights);
-}
+// // int main(){
+// //     vector<int> heights={4,2,0,6,3,2,5};
+// 
+// //     cout<<trap(heights);
+// // }

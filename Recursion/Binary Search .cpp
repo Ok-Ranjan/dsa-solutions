@@ -19,7 +19,7 @@ int binarySearch( vector<int> arr , int key , int low , int upper){
         return binarySearch(arr, key , low , mid-1);
     
 }
-int main(){
-    vector<int> arr = {10,20,30,40,50,60,70};
-    cout<<binarySearch(arr, 60, 0 , arr.size()-1);
-}
+// int main(){
+//     vector<int> arr = {10,20,30,40,50,60,70};
+//     cout<<binarySearch(arr, 60, 0 , arr.size()-1);
+// }

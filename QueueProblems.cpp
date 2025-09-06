@@ -58,19 +58,19 @@ void queueReversal(queue<int> &que){
     }
 }
 
-int main(){
-    // string str = "aabccxb";
-    // nonReaptingLeter(str);
-
-    queue<int> q;
-    for(int i=1; i<=10; i++)
-        q.push(i);
-    
-    //  Interleave2Queues(q);
-    queueReversal(q);
-    while(!q.empty()){
-        cout<<q.front()<<endl;
-        q.pop();
-    }
-    return 0;
-}
+// // int main(){
+// //     // string str = "aabccxb";
+// //     // nonReaptingLeter(str);
+// // 
+// //     queue<int> q;
+// //     for(int i=1; i<=10; i++)
+// //         q.push(i);
+// //     
+// //     //  Interleave2Queues(q);
+// //     queueReversal(q);
+// //     while(!q.empty()){
+// //         cout<<q.front()<<endl;
+// //         q.pop();
+// //     }
+//     return 0;
+// }

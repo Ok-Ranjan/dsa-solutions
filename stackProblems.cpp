@@ -219,20 +219,20 @@ int maxAreaInHistogram(vector<int> height){
     return maxArea;
 }
 
-int main(){
-    
-    vector<int> heights={2,1,5,6,2,3};
-
-    cout<<maxAreaInHistogram(heights);
-
-    // for(int i=0; i<nsl.size(); i++){
-    //     cout<< nsl[i] <<" ";
-    // }
-    // cout<<endl;
-    // for(int i=0; i<nsr.size(); i++){
-    //     cout<< nsr[i] <<" ";
-    // }
-    cout<<endl;
-
-    return 0;
-}
+// // int main(){
+// //     
+// //     vector<int> heights={2,1,5,6,2,3};
+// 
+//     cout<<maxAreaInHistogram(heights);
+// 
+//     // for(int i=0; i<nsl.size(); i++){
+//     //     cout<< nsl[i] <<" ";
+//     // }
+//     // cout<<endl;
+//     // for(int i=0; i<nsr.size(); i++){
+//     //     cout<< nsr[i] <<" ";
+//     // }
+//     cout<<endl;
+// 
+//     return 0;
+// }

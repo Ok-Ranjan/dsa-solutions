@@ -61,9 +61,9 @@ void nQueen(vector<vector<char>> board, int row, int &noSol) {
     }
 }
 
-int main() {
-    int n =5;
-    vector<vector<char>> board(n,vector<char>(n,'.'));
-    int noSol = 0;
-    nQueen(board,0,noSol);
-}
+// int main() {
+//     int n =5;
+//     vector<vector<char>> board(n,vector<char>(n,'.'));
+//     int noSol = 0;
+//     nQueen(board,0,noSol);
+// }

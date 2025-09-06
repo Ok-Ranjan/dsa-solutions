@@ -33,11 +33,11 @@ void mergeSort( vector<string> &arr , int si ,int ei){
     mergeSort( arr, mid+1, ei); //right half
     merge( arr, si, mid, ei);   //merge left & right
 }
-int main(){
-    vector<int> arr={6,3,7,5,2,4};
-    vector<string> str={"sun","earth","mars","mercury"};
-    // mergeSort(arr,0,arr.size()-1);
-    mergeSort(str,0,str.size()-1);
-    for( string v : str)
-        cout<<v<<" ";
-}
+// int main(){
+//     vector<int> arr={6,3,7,5,2,4};
+//     vector<string> str={"sun","earth","mars","mercury"};
+//     // mergeSort(arr,0,arr.size()-1);
+//     mergeSort(str,0,str.size()-1);
+//     for( string v : str)
+//         cout<<v<<" ";
+// }

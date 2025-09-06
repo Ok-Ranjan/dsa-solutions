@@ -76,22 +76,22 @@ class dbLL{
         }
 };
 
-int main(){
-    dbLL l1;
-    l1.pushFront(4);
-    l1.pushFront(3);
-    l1.pushFront(2);
-    l1.pushFront(1);
-    l1.push_back(23);
-    l1.push_back(54);
-    l1.push_back(245);
-    
-    l1.printLL();
-    
-    l1.popFront();
-    l1.popFront();
-    l1.pop_back();
-    l1.pop_back();
-
-    l1.printLL();
-}
+// // int main(){
+// //     dbLL l1;
+// //     l1.pushFront(4);
+// //     l1.pushFront(3);
+// //     l1.pushFront(2);
+// //     l1.pushFront(1);
+// //     l1.push_back(23);
+// //     l1.push_back(54);
+// //     l1.push_back(245);
+// //     
+// //     l1.printLL();
+// //     
+// //     l1.popFront();
+// //     l1.popFront();
+// //     l1.pop_back();
+// //     l1.pop_back();
+// // 
+// //     l1.printLL();
+// // }

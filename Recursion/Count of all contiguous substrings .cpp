@@ -21,7 +21,7 @@ int countAllSubString( string s , int st , int end , int cnt){
     return countAllSubString( s, st, end+1 , cnt);
 }
 
-int main( ){
-    string s="aba";
-    cout<<countAllSubString(s,0,0,0);
-}
+// int main( ){
+//     string s="aba";
+//     cout<<countAllSubString(s,0,0,0);
+// }

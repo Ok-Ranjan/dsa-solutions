@@ -60,12 +60,12 @@ int nQueens(vector<vector<char>> board, int row) {
     return count; //no of possible solutions at each level
 }
 
-int main() {
-    int n = 4 ;
-    vector<vector<char>> board(n,vector<char>(n,'.'));
-    int count = nQueens(board,0);
-    cout<<"total Solution: "<<count;
-    // printBoard(board);
-
-    return 0;
-}
+// int main() {
+//     int n = 4 ;
+//     vector<vector<char>> board(n,vector<char>(n,'.'));
+//     int count = nQueens(board,0);
+//     cout<<"total Solution: "<<count;
+//     // printBoard(board);
+// 
+//     return 0;
+// }

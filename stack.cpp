@@ -34,18 +34,18 @@ class Stack{
 
 };
 
-int main(){
-    Stack<int> s;
-
-    s.push(3);
-    s.push(2);
-    s.push(1);
-
-    while(!s.isEmpty()){
-        cout<<s.top()<<" ^ ";
-        s.pop();
-    }
-        // s.pop();
-
-    // cout<<s.top();
-}
+// // int main(){
+// //     Stack<int> s;
+// // 
+// //     s.push(3);
+// //     s.push(2);
+// //     s.push(1);
+// // 
+// //     while(!s.isEmpty()){
+// //         cout<<s.top()<<" ^ ";
+// //         s.pop();
+// //     }
+//         // s.pop();
+// 
+//     // cout<<s.top();
+// }
